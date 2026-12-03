@@ -1,0 +1,7 @@
+# Copyright (c) 2026 embed-dsp, All Rights Reserved.
+# Author: Gudmundur Bogason <gb@embed-dsp.com>
+
+etc/basalt_config.totals.*.json
+github/
+templates/
+tmp/
