@@ -2,6 +2,7 @@
 # Author: Gudmundur Bogason <gb@embed-dsp.com>
 
 etc/basalt_config.totals.*.json
-github/
+patches/
+prompts/
 templates/
 tmp/
